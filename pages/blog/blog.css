@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=League+Gothic&display=swap');
+
+:root{
+    --w-column: 200px;
+}
+
+/* Global */
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+body{
+    margin: 0;
+    font-size: 15px;
+    font-family: Poppins;
+    color: #fff;
+    background-image: radial-gradient(circle at center, #2b2e4f, #111126);
+    background-attachment: fixed;
+    transform: translateX(30px);
+    opacity: 0;
+    animation: slideFade 0.6s ease forwards;
+}
+
+@keyframes slideFade{
+    from { transform: translateX(30px); opacity: 0; }
+    to   { transform: translateX(0); opacity: 1; }
+}
+
+/* Header */
+header{
+    background-color: rgba(255, 255, 255, 0.007);
+    backdrop-filter: blur(10px);
+    border-radius: 50px;
+    position: fixed;
+    z-index: 10;
+    width: min(1200px, 90vw);
+    height: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: grid;
+    grid-template-columns: 1fr calc(var(--w-column) * 5);
+    gap: 10%;
+    align-items: center;
+}
+
+header .logo img{
+    width: 50px;
+}
+
+header nav ul{
+    display: grid;
+    grid-template-columns: repeat(6, var(--w-column));
+    cursor: pointer;
+}
+
+/* Offers Section */
+.offers{
+    width: min(1200px, 90vw);
+    margin: 120px auto 80px auto;
+    padding: 50px;
+    text-align: center;
+    color: #fff;
+}
+
+.offers h2{
+    font-family: 'League Gothic';
+    font-size: 4em;
+    margin-bottom: 40px;
+}
+
+.offers-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.offer-card{
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+    transition: 0.3s;
+    background-color: rgba(255,255,255,0.05);
+    border-radius: 20px;
+}
+
+.offer-card img{
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.offer-card p{
+    font-size: 1em;
+    color: #fff8;
+}
+
+.offer-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Footer */
+footer{
+    padding: 40px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+    margin: 80px auto 30px auto;
+}
+
+footer .footer-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+footer .footer-logo img{
+    width: 60px;
+}
+
+footer .footer-links ul{
+    display: flex;
+    gap: 30px;
+    cursor: pointer;
+}
+
+footer .footer-links ul li:hover{
+    color: #81baa0;
+    transition: 0.3s;
+}
+
+footer .footer-social{
+    display: flex;
+    gap: 20px;
+    font-size: 1.5em;
+    color: #fff7;
+}
+
+footer .footer-social i:hover{
+    color: #81baa0;
+    transition: 0.3s;
+}
+
+footer p{
+    font-size: 0.9em;
+    color: #fff5;
+}
+
+/* Hide Products h2 */
+.products h2 {
+    visibility: hidden;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.products-container{
+    width: min(1200px, 90vw);
+    margin: 120px auto 50px auto;
+    display: flex;           
+    flex-direction: column;  
+    gap: 30px;
+}
+
+.product-card{
+    background-color: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;             
+    transition: 0.3s;
+}
+
+.product-card img{
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.product-card h3{
+    font-family: sans-serif;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    text-align: right;
+}
+
+.product-card p{
+    font-size: 0.95em;
+    color: #fff8;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.product-card button{
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-family: 'League Gothic';
+    text-transform: uppercase;
+    color: #fff;
+    background-image: linear-gradient(to right, #81baa0, #46a39c);
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.product-card .price {
+    margin: 10px 0;
+    font-size: 1.1em;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.product-card .current-price {
+    font-weight: bold;
+    color: #fff;
+}
+
+.product-card .old-price {
+    text-decoration: line-through;
+    color: #ff6b6b;
+    font-size: 0.9em;
+}

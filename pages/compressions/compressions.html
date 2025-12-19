@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compression Page</title>
+    <link rel="stylesheet" href="/pages/compressions/compressions.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <figure class="logo">
+            <img src="../../img/logo.png" alt="Logo">
+        </figure>
+        <nav>
+            <ul>
+                <li onclick="location.href='/pages/home/home.html'">HOME</li>
+                <li onclick="location.href='/pages/accessories/accessories.html'">ACCESSORIES</li>
+                <li onclick="location.href='/pages/supplements/supplements.html'">SUPPLEMENTS</li>
+                <li onclick="location.href='/pages/compressions/compressions.html'">COMPRESSIONS</li>
+                <li onclick="location.href='/pages/blog/blog.html'">BLOG</li>
+            </ul>
+        </nav>
+         <div class="cart-floating" id="cartFloating">
+  <div class="cart-icon" id="cartIcon">
+    <span class="cart-count" id="cartCount">0</span>
+    <i class="fa-solid fa-cart-shopping"></i>
+  </div>
+</div>
+
+<div id="cartPopup" class="cart-popup" aria-hidden="true">
+  <div class="cart-popup-arrow" id="cartPopupArrow"></div>
+  <div class="cart-popup-content" id="cartPopupContent">
+    <div class="cart-popup-header">
+      <h3>Your Cart</h3>
+    </div>
+    <div class="cart-items" id="cartItems">
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <strong id="cartTotal">0 EGP</strong></div>
+      <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+</div>
+    </header>
+
+    <!-- Products Section -->
+    <section class="products">
+        <h2>Our Accessories</h2>
+        <div class="products-container">
+            <div class="product-card">
+                <img src="../../img/comp1.webp" alt="compression">
+                <h3>Mavin Compression</h3>
+                <p>High-performance compression gear designed to support muscles, improve blood circulation, and reduce fatigue. 
+                    Perfect for workouts, recovery, and enhanced athletic performance.</p>
+                <div class="price">
+                    <span class="current-price">450 EGP</span>
+                    <span class="old-price">650 EGP</span>
+                </div>
+                <button onclick="addToCartItem({id: 'comp-1', name: 'Mavin Compression', price: 450})">Add To Cart</button>
+            </div>
+
+            <div class="product-card">
+    <img src="../../img/comp2.webp" alt="compression">
+    <h3>GZIP Compression</h3>
+    <p>Premium compression apparel that stabilizes muscles and boosts endurance.
+         Ideal for training, recovery, and maximizing performance in every workout.</p>
+
+    <div class="price">
+                    <span class="current-price">450 EGP</span>
+                    <span class="old-price">650 EGP</span>
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-2', name: 'GZIP Compression', price: 450})">Add To Cart</button>
+</div>
+<div class="product-card">
+    <img src="../../img/comp3.webp" alt="compression">
+    <h3>LZ4 Compression</h3>
+    <p>Compression gear engineered to enhance circulation, reduce muscle strain, and improve workout efficiency. 
+        Perfect for athletes seeking support and peak performance.</p>
+
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span> 
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-3', name: 'LZ4 Compression', price: 450})">Add To Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="../../img/comp4.jpg" alt="compression">
+    <h3>Snappy Compression</h3>
+    <p>Durable compression wear designed to support muscles and speed up recovery. 
+        Ideal for intense training, sports, and everyday performance enhancement.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span> 
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-4', name: 'Snappy Compression', price: 450})">Add To Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="../../img/comp5.webp" alt="compression">
+    <h3>Zstandard Compression</h3>
+    <p>Advanced compression apparel that improves blood flow, stabilizes muscles,
+         and boosts performance. Perfect for workouts, recovery, and athletic endurance.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span>
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-5', name: 'Zstandard Compression', price: 450})">Add To Cart</button>
+</div>
+<div class="product-card">
+    <img src="../../img/comp6.jpg" alt="compression ">
+    <h3>LZMA Compression</h3>
+    <p>Compression gear built to reduce fatigue and prevent injuries during intense workouts.
+         Provides full support and comfort for peak athletic performance.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span> 
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-6', name: 'LZMA Compression', price: 450})">Add To Cart</button>
+</div>
+<div class="product-card">
+    <img src="../../img/comp7.jpg" alt="compression">
+    <h3>LZW Compression</h3>
+    <p>Elite compression wear designed to enhance muscle support and endurance.
+         Perfect for training, recovery, and maximizing workout results.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span> 
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-7', name: 'LZW Compression', price: 450})">Add To Cart</button>
+</div>
+<div class="product-card">
+    <img src="../../img/comp8.avif" alt="compression">
+    <h3>Deflate Compression</h3>
+    <p>High-quality compression gear that boosts circulation and stabilizes muscles. 
+        Ideal for improving performance, reducing fatigue, and speeding up recovery.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span> 
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-8', name: 'Deflate Compression', price: 450})">Add To Cart</button>
+</div>
+<div class="product-card">
+    <img src="../../img/comp9.avif" alt="compression">
+    <h3 class="home">Bzip2 Compression</h3>
+    <p>Performance compression wear engineered to support muscles and enhance endurance. 
+        Perfect for intense workouts and faster recovery.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">45O EGP</span>
+        <span class="old-price">650 EGP</span> 
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-9', name: 'Bzip2 Compression', price: 450})">Add To Cart</button>
+</div>
+<div class="product-card">
+    <img src="../../img/comp10.jpg" alt="compression">
+    <h3>XZ Compression</h3>
+    <p>Compression apparel designed to improve blood flow, reduce muscle strain,
+         and boost athletic performance. 
+        Ideal for training, recovery, and peak endurance.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span> 
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-10', name: 'XZ Compression', price: 450})">Add To Cart</button>
+</div>
+<div class="product-card">
+    <img src="../../img/comp11.webp" alt="compression">
+    <h3>RLE Compression</h3>
+    <p>Premium compression gear that supports muscles and enhances performance.
+         Perfect for workouts, recovery, and pushing your limits safely.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span> 
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-11', name: 'RLE Compression', price: 450})">Add To Cart</button>
+</div>
+<div class="product-card">
+    <img src="../../img/comp12.avif" alt="compression">
+    <h3>Huffman Compression</h3>
+    <p>Advanced compression wear designed to stabilize muscles and reduce fatigue.
+         Ideal for athletes seeking maximum support and improved performance.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span> 
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-12', name: 'Huffman Compression', price: 450})">Add To Cart</button>
+</div>
+<div class="product-card">
+    <img src="../../img/comp13.webp" alt="compression">
+    <h3>LZ77 Compression</h3>
+    <p>Compression gear built to enhance muscle support, improve endurance, and speed up recovery.
+         Perfect for intense training and peak athletic performance.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span> 
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-13', name: 'LZ77 Compression', price: 450})">Add To Cart</button>
+</div>
+<div class="product-card">
+    <img src="../../img/comp14.jpg" alt="compression">
+    <h3>LZ78 Compression</h3>
+    <p>High-performance compression wear engineered to support muscles and boost workout efficiency. 
+        Ideal for training, recovery, and maximum performance.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span>
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-14', name: 'LZ78 Compression', price: 450})">Add To Cart</button>
+</div>
+<div class="product-card">
+    <img src="../../img/comp15.webp" alt="compression">
+    <h3>TENS Compression</h3>
+    <p>Durable compression apparel designed to enhance muscle stability and reduce fatigue.
+         Perfect for workouts, recovery, and peak performance.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">450 EGP</span>
+        <span class="old-price">650 EGP</span> 
+    </div>
+
+                <button onclick="addToCartItem({id: 'comp-15', name: 'TENS Compression', price: 450})">Add To Cart</button>
+</div>
+
+
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="../../img/logo.png" alt="Logo">
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li onclick="location.href='/pages/home/home.html'">HOME</li>
+                <li onclick="location.href='/pages/accessories/accessories.html'">ACCESSORIES</li>
+                <li onclick="location.href='/pages/supplements/supplements.html'">SUPPLEMENTS</li>
+                <li onclick="location.href='/pages/compressions/compressions.html'">COMPRESSIONS</li>
+                <li onclick="location.href='/pages/blog/blog.html'">BLOG</li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+            <p class="copyright">
+                &copy; 2025 Only Bugs Store. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+   <script src="/cart.js"></script>
+</body>
+</html>

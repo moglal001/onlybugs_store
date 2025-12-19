@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnlyBugsStore</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <figure class="logo">
+            <img src="../../img/logo.png" alt="">
+        </figure>
+        <nav>
+            <ul>
+                <li onclick="location.href='/pages/home/home.html'">HOME</li>
+                <li onclick="location.href='/pages/accessories/accessories.html'">ACCESSORIES</li>
+                <li onclick="location.href='/pages/supplements/supplements.html'">SUPPLEMENTS</li>
+                <li onclick="location.href='/pages/compressions/compressions.html'">COMPRESSIONS</li>
+                <li onclick="location.href='/pages/blog/blog.html'">BLOG</li>
+            </ul>
+        </nav>
+    <div class="cart-floating" id="cartFloating">
+<div class="cart-icon" id="cartIcon">
+    <span class="cart-count" id="cartCount">0</span>
+    <i class="fa-solid fa-cart-shopping"></i>
+</div>
+</div>
+
+
+<div id="cartPopup" class="cart-popup" aria-hidden="true">
+  <div class="cart-popup-arrow" id="cartPopupArrow"></div>
+  <div class="cart-popup-content" id="cartPopupContent">
+    <div class="cart-popup-header">
+      <h3>Your Cart</h3>
+    </div>
+    <div class="cart-items" id="cartItems">
+      
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <strong id="cartTotal">0 EGP</strong></div>
+      <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+</div>
+
+    </header>
+
+    <section class="carousel">
+        <div class="list">
+            <div class="item">
+                <figure>
+                    <img src="../../img/3.png" alt="">
+                </figure>
+                <div class="content">
+                    <p class="category">SUPPLEMENTS</p>
+                    <h2>CREATINE</h2>
+                    <p class="description">
+                        Creatine monohydrate is a powerful performance supplement that boosts strength, increases muscle size, and enhances workout intensity.
+                        It supports ATP production, giving your muscles more energy during heavy lifting and high-intensity exercises.
+                        Pure, fast-absorbing, and easy to mix with water or juice.
+                        Ideal for athletes who want faster recovery, increased endurance, and noticeable gains in strength.
+                    </p>
+                    <div class="more">
+                        <button onclick="addToCartItem({id: 'creatine-2', name: 'Creatine Monohydrate', price: 600})">Add To Cart</button>
+                        <button onclick="location.href='/pages/supplements/supplements.html'" ><i class="fa-solid fa-play" ></i> See More</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <figure>
+                    <img src="../../img/2.png" alt="">
+                </figure>
+                <div class="content">
+                    <p class="category">COMPRESSIONS</p>
+                    <h2>COMPRESSION</h2>
+                    <p class="description">
+                        A performance compression T-shirt made from breathable, stretchable fabric that fits comfortably around your body.
+                        It supports your muscles, improves blood flow, and keeps you cool during training. Lightweight, sweat-wicking, and perfect for
+                        gym sessions, running, or any sports activity. Designed for maximum comfort and mobility.
+                    </p>
+                    <div class="more">
+                        <button onclick="addToCartItem({id: 'comp-1', name: 'Compression', price: 450})">Add To Cart</button>
+                        <button onclick="location.href='/pages/compressions/compressions.html'"><i class="fa-solid fa-play"></i> See More</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <figure>
+                    <img src="../../img/1.png" alt="">
+                </figure>
+                <div class="content">
+                    <p class="category">ACCESSORIES</p>
+                    <h2>SHAKER</h2>
+                    <p class="description">
+                        For smooth mixing and everyday use, it features a leak-proof lid, a built-in mixing ball,
+                        and a comfortable grip. Whether you’re preparing protein shakes, pre-workout, or hydration drinks, the shaker is made from high-quality BPA-free materials to ensure safe and long-lasting use.
+                        Its compact design fits easily in gym bags and cup holders, making it a reliable choice for training, work, or travel.
+                    </p>
+                    <div class="more">
+                        <button onclick="addToCartItem({id: 'shaker-1', name: 'Shaker Bottle', price: 80})">Add To Cart</button>
+                        <button onclick="location.href='/pages/accessories/accessories.html'"><i class="fa-solid fa-play"></i> See More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="arrows">
+            <button id="prev"><i class="fa-solid fa-chevron-left"></i></button>
+            <button id="next"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <div class="indicators">
+            <div class="number">02</div>
+            <ul>
+                <li class="active"></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="offers">
+        <h2>Our Offers</h2>
+        <div class="offers-container">
+            <div class="offer-card">
+                <img src="../../img/offer1.jpeg" alt="Offer 1">
+                <p>Get 20% off on all supplements this week!</p>
+            </div>
+            <div class="offer-card">
+                <img src="../../img/offer2.png" alt="Offer 2">
+                <p>Buy 1 Compression T-shirt, get 1 shaker free.</p>
+            </div>
+            <div class="offer-card">
+                <img src="../../img/offer3.png" alt="Offer 3">
+                <p>Exclusive bundles for fitness enthusiasts with free shipping.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose-us">
+        <div class="why-container">
+            <div class="why-text">
+                <h2>Why Choose Us</h2>
+                <p>
+                    We provide the highest quality products for your fitness journey.
+                    From premium supplements to durable gym accessories, our focus is on enhancing your performance and ensuring your satisfaction.
+                    With expert guidance, innovative solutions, and trusted products, we make sure every athlete reaches their goals efficiently and safely.
+                </p>
+                <button>Learn More</button>
+            </div>
+            <div class="why-image">
+                <img src="../../img/someone-running.png" alt="Why Choose Us">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="../../img/logo.png" alt="Logo">
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li onclick="location.href='/pages/home/home.html'">HOME</li>
+                <li onclick="location.href='/pages/accessories/accessories.html'">ACCESSORIES</li>
+                <li onclick="location.href='/pages/supplements/supplements.html'">SUPPLEMENTS</li>
+                <li onclick="location.href='/pages/compressions/compressions.html'">COMPRESSIONS</li>
+                <li onclick="location.href='/pages/blog/blog.html'">BLOG</li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+            <p class="copyright">
+                &copy; 2025 Only Bugs Store. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="/carousel.js"></script>
+        <script src="/cart.js"></script>
+
+</body>
+</html>

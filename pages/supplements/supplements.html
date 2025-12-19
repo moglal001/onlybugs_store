@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supplements Page</title>
+    <link rel="stylesheet" href="/pages/supplements/supplements.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <figure class="logo">
+            <img src="../../img/logo.png" alt="Logo">
+        </figure>
+        <nav>
+            <ul>
+               <li onclick="location.href='/pages/home/home.html'">HOME</li>
+                <li onclick="location.href='/pages/accessories/accessories.html'">ACCESSORIES</li>
+                <li onclick="location.href='/pages/supplements/supplements.html'">SUPPLEMENTS</li>
+                <li onclick="location.href='/pages/compressions/compressions.html'">COMPRESSIONS</li>
+                <li onclick="location.href='/pages/blog/blog.html'">BLOG</li>
+            </ul>
+        </nav>
+        <div class="cart-floating" id="cartFloating">
+  <div class="cart-icon" id="cartIcon">
+    <span class="cart-count" id="cartCount">0</span>
+    <i class="fa-solid fa-cart-shopping"></i>
+  </div>
+</div>
+
+<div id="cartPopup" class="cart-popup" aria-hidden="true">
+  <div class="cart-popup-arrow" id="cartPopupArrow"></div>
+  <div class="cart-popup-content" id="cartPopupContent">
+    <div class="cart-popup-header">
+      <h3>Your Cart</h3>
+    </div>
+    <div class="cart-items" id="cartItems">
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <strong id="cartTotal">0 EGP</strong></div>
+      <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+</div>
+    </header>
+    <section class="filter-bar">
+    <input type="text" id="searchInput" placeholder="Search products...">
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="protein">Protein</option>
+        <option value="creatine">Creatine</option>
+        <option value="amino">Amino</option>
+        <option value="pre-workout">Pre-workout</option>
+
+    </select>
+
+    <select id="priceFilter">
+        <option value="all">All Prices</option>
+        <option value="low">Below 400 EGP</option>
+        <option value="mid">400 EGP - 900 EGP</option>
+        <option value="high">Above 900 EGP</option>
+    </select>
+</section>
+    <!-- Products Section -->
+    <section class="products">
+        <h2>Our Accessories</h2>
+        <div class="products-container">
+            <div class="product-card"data-category="protein" data-price="1500">   
+                <img src="../../img/supp1.jpg" alt="protein powder">
+                <h3>protein powder</h3>
+                <p>High-quality protein powder formulated to support muscle growth and fast recovery. 
+                    Smooth mix, great taste, and perfect for post-workout nutrition.</p>
+                <div class="price">
+                    <span class="current-price">1500 EGP</span>
+                    <span class="old-price">1900 EGP</span>
+                </div>
+                <button onclick="addToCartItem({id: 'pro-1', name: 'Whey Protein', price: 1500})">Add To Cart</button>
+            </div>
+
+            <div class="product-card"data-category="protein" data-price="950">
+    <img src="../../img/supp2.jpg" alt="protein powder">
+    <h3>protein powder</h3>
+    <p>Premium protein powder designed to fuel your muscles and boost daily performance. 
+        Easy to mix, rich in flavor, and ideal for building strength.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">950 EGP</span>
+        <span class="old-price">1250 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'pro-2', name: 'Whey Protein', price: 950})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="creatine" data-price="600">
+    <img src="../../img/supp3.jpg" alt="Creatine Monohydrate">
+    <h3>Creatine Monohydrate</h3>
+    <p>Pure creatine monohydrate engineered to increase strength, power, and workout performance.
+         Fast-dissolving, high-quality formula for maximum results.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">600 EGP</span>
+        <span class="old-price">850 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'creatine-1', name: 'Creatine Monohydrate', price: 600})">Add To Cart</button>
+</div>
+
+<div class="product-card"data-category="protein" data-price="1500">  
+      <img src="../../img/supp4.jpg" alt="protein powder">
+    <h3>protein powder</h3>
+    <p>Advanced protein powder crafted to support lean muscle and enhance recovery.
+         Smooth, easy-mix formula perfect for daily nutrition and intense training.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">1500 EGP</span>
+        <span class="old-price">1900 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'pro-3', name: 'Whey Protein ', price: 1500})">Add To Cart</button>
+</div>
+
+<div class="product-card"data-category="amino" data-price="400">
+    <img src="../../img/supp5.jpg" alt="amino complex">
+    <h3>Amino complex</h3>
+    <p>Amino complex formulated to boost muscle recovery, energy, and endurance.
+         Fast-absorbing blend designed to support performance during and after workouts.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">400 EGP</span>
+        <span class="old-price">680 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'amino-1', name: 'Amino complex', price: 400})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="protein" data-price="1300">
+    <img src="../../img/supp6.jpeg" alt="protein powder">
+    <h3>protein powder</h3>
+    <p>High-quality whey protein designed to support muscle growth, strength, and fast recovery
+        . Smooth mixing and great taste for perfect post-workout nutrition.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">1300 EGP</span>
+        <span class="old-price">1500 EGP</span>
+    </div>
+
+    <button>Add To Cart</button>
+</div>
+<div class="product-card"data-category="protein" data-price="1700">
+    <img src="../../img/supp7.jpg" alt="whey protein chocolate">
+    <h3>whey protein chocolate</h3>
+    <p>Delicious chocolate whey protein crafted for muscle growth and rapid recovery. Smooth, 
+        rich flavor with easy mixing for the perfect post-workout shake.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">1700 EGP</span>
+        <span class="old-price">2300 EGP</span>
+    </div>
+
+    <button onclick="addToCartItem({id: 'pro-4', name: 'Whey Protein flavor', price: 1500})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="creatine" data-price="600">
+    <img src="../../img/supp8.webp" alt="Creatine Monohydrate">
+    <h3>Creatine Monohydrate</h3>
+    <p>Creatine monohydrate is a powerful performance supplement that boosts strength, increases muscle size, and enhances workout intensity.
+                        It supports ATP production, giving your muscles more energy during heavy lifting and high-intensity exercises.
+                        Pure, fast-absorbing, and easy to mix with water or juice.
+                        Ideal for athletes who want faster recovery, increased endurance, and noticeable gains in strength.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">600 EGP</span>
+        <span class="old-price">750 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'creatine-2', name: 'Creatine Monohydrate', price: 600})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="creatine" data-price="650">
+    <img src="../../img/supp9.webp" alt="micronised creatine">
+    <h3 class="home">micronised creatine</h3>
+    <p>Micronized creatine designed for faster absorption, increased strength, 
+        and improved performance.
+         Ultra-fine powder that mixes easily for maximum results.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">65O EGP</span>
+        <span class="old-price">830 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'creatine-3', name: 'Creatine Monohydrate', price: 650})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="pre-workout" data-price="300">
+    <img src="../../img/supp10.avif" alt="Gold Standard pre-workout">
+    <h3>Gold Standard pre-workout</h3>
+    <p>Gold Standard pre-workout formulated to boost energy, focus, and performance. 
+        Delivers clean power, great flavor, and intensity for every training session.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">300 EGP</span>
+        <span class="old-price">450 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'pre-1', name: 'Gold Standard pre-workout', price: 300})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="pre-workout" data-price="360">
+    <img src="../../img/supp11.jpg" alt="C4 pre-workout">
+    <h3>C4 pre-workout</h3>
+    <p>C4 pre-workout engineered to ignite energy, focus, and explosive performance. 
+        A powerful formula perfect for intense training and maximum results.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">360 EGP</span>
+        <span class="old-price">459 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'pre-2', name: 'C4 pre-workout', price: 360})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="pre-workout" data-price="200">
+    <img src="../../img/supp12.jpg" alt="NitraFlex Ultra">
+    <h3>NitraFlex Ultra</h3>
+    <p>NitraFlex Ultra designed to boost nitric oxide, enhance blood flow, 
+        and maximize muscle pumps. Perfect for intense workouts and peak performance.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">200 EGP</span>
+        <span class="old-price">250 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'pre-3', name: 'NitraFlex Ultra pre-workout', price: 200})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="pre-workout" data-price="1200">
+    <img src="../../img/supp13.png" alt="NO-Xplode pre-workout">
+    <h3>NO-Xplode pre-workout</h3>
+    <p>NO-Xplode pre-workout formulated to deliver explosive energy, focus, and endurance. 
+        Boosts strength and performance for intense training sessions.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">1200 EGP</span>
+        <span class="old-price">1650 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'pre-4', name: 'NO-Xplode pre-workout', price: 1200})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="pre-workout" data-price="1000">
+    <img src="../../img/supp14.webp" alt="Swolverine Pre-Workout">
+    <h3>Swolverine Pre-Workout</h3>
+    <p>Swolverine Pre-Workout designed to fuel energy, focus, and endurance for peak performance. 
+        Perfect for intense training sessions and maximum muscle pumps.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">1000 EGP</span>
+        <span class="old-price">1250 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'pre-4', name: 'Swolverine Pre-Workout', price: 1000})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="pre-workout" data-price="570">
+    <img src="../../img/supp15.jpg" alt="Pump Pre-Workout">
+    <h3>Pump Pre-Workout</h3>
+    <p>Pump Pre-Workout formulated to boost blood flow, energy, and muscle pumps.
+         Ideal for intense workouts and enhanced performance at the gym.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">570 EGP</span>
+        <span class="old-price">950 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'pre-5', name: 'Pump Pre-Workout', price: 570})">Add To Cart</button>
+</div>
+
+
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="../../img/logo.png" alt="Logo">
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li onclick="location.href='/pages/home/home.html'">HOME</li>
+                <li onclick="location.href='/pages/accessories/accessories.html'">ACCESSORIES</li>
+                <li onclick="location.href='/pages/supplements/supplements.html'">SUPPLEMENTS</li>
+                <li onclick="location.href='/pages/compressions/compressions.html'">COMPRESSIONS</li>
+                <li onclick="location.href='/pages/blog/blog.html'">BLOG</li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+            <p class="copyright">
+                &copy; 2025 Only Bugs Store. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+    <script src="/cart.js"></script>
+    <script src="/filterProducts.js"></script>
+</body>
+</html>

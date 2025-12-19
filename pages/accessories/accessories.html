@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessories Page</title>
+    <link rel="stylesheet" href="/pages/accessories/accessories.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+
+<body>
+    <!-- Header -->
+    <header>
+        <figure class="logo">
+            <img src="../../img/logo.png" alt="Logo">
+        </figure>
+        <nav>
+            <ul>
+                <li onclick="location.href='/pages/home/home.html'">HOME</li>
+                <li onclick="location.href='/pages/accessories/accessories.html'">ACCESSORIES</li>
+                <li onclick="location.href='/pages/supplements/supplements.html'">SUPPLEMENTS</li>
+                <li onclick="location.href='/pages/compressions/compressions.html'">COMPRESSIONS</li>
+                <li onclick="location.href='/pages/blog/blog.html'">BLOG</li>
+            </ul>
+        </nav>
+        <div class="cart-floating" id="cartFloating">
+  <div class="cart-icon" id="cartIcon">
+    <span class="cart-count" id="cartCount">0</span>
+    <i class="fa-solid fa-cart-shopping"></i>
+  </div>
+</div>
+
+<div id="cartPopup" class="cart-popup" aria-hidden="true">
+  <div class="cart-popup-arrow" id="cartPopupArrow"></div>
+  <div class="cart-popup-content" id="cartPopupContent">
+    <div class="cart-popup-header">
+      <h3>Your Cart</h3>
+    </div>
+    <div class="cart-items" id="cartItems">
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <strong id="cartTotal">0 EGP</strong></div>
+      <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+</div>
+    </header>
+<section class="filter-bar">
+    <input type="text" id="searchInput" placeholder="Search products...">
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="shaker">Shakers</option>
+        <option value="bag">Bags</option>
+        <option value="strap">Straps</option>
+        <option value="belt">Belts</option>
+        <option value="grip">Grips</option>
+
+    </select>
+
+    <select id="priceFilter">
+        <option value="all">All Prices</option>
+        <option value="low">Below 400 EGP</option>
+        <option value="mid">400 EGP - 900 EGP</option>
+        <option value="high">Above 900 EGP</option>
+    </select>
+</section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <h2>Our Accessories</h2>
+        <div class="products-container">
+            <div class="product-card" data-category="strap" data-price="55">
+                <img src="../../img/acc1.jpg" alt="Gym Lifting Strap">
+                <h3>Gym Lifting Strap</h3>
+                <p>Premium gym lifting straps designed to 
+                    boost your grip strength and stability during heavy lifts. Built with durable, 
+                    comfortable material to help you lift more with confidence.</p>
+                <div class="price">
+                    <span class="current-price">55 EGP</span>
+                    <span class="old-price">85 EGP</span>
+                </div>
+                <button onclick="addToCartItem({id: 'strap-1', name: 'Gym Lifting Strap', price: 55})">Add To Cart</button>
+            </div>
+
+            <div class="product-card"data-category="strap" data-price="95">
+    <img src="../../img/acc2.png" alt="Gym Lifting Strap">
+    <h3>Gym Lifting Strap</h3>
+    <p>High-quality lifting straps that give you a stronger, 
+        more secure grip on every pull. Perfect for deadlifts, rows, 
+        and heavy training with maximum comfort and control.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">95 EGP</span>
+        <span class="old-price">125 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'strap-2', name: 'Gym Lifting Strap', price: 95})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="shaker" data-price="35">
+    <img src="../../img/acc3.png" alt="Shaker Bottle">
+    <h3>Shaker Bottle</h3>
+    <p>High-quality BPA-free shaker, perfect for protein shakes and hydration drinks.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">35 EGP</span>
+        <span class="old-price">50 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'shaker-2', name: 'Shaker Bottle', price: 35})">Add To Cart</button>
+</div>
+
+<div class="product-card"data-category="shaker" data-price="80">
+    <img src="../../img/acc4.webp" alt="Shaker Bottle">
+    <h3>Shaker Bottle</h3>
+    <p>High-performance shaker bottle built for effortless blending
+         and leak-proof use. Ideal for protein shakes, supplements,
+         and staying fueled throughout your day.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">80 EGP</span>
+        <span class="old-price">105 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'shaker-3', name: 'Shaker Bottle', price: 80})">Add To Cart</button>
+</div>
+
+<div class="product-card"data-category="strap" data-price="190">
+    <img src="../../img/acc5.png" alt="Figure 8 lifting straps">
+    <h3>Figure 8 lifting straps</h3>
+    <p>Figure 8 lifting straps built for
+         maximum grip and zero slip during heavy deadlifts.
+         Designed to lock your hands to the bar for unmatched stability, power, and control.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">190 EGP</span>
+        <span class="old-price">130 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'strap-3', name: 'Gym Lifting Strap', price: 190})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="belt" data-price="460">
+    <img src="../../img/acc6.jpg" alt="Premium gym waist belt">
+    <h3>Premium gym waist belt</h3>
+    <p>Premium gym waist belt designed to support your core and protect your lower back
+         during heavy lifts. Built for stability, comfort, 
+        and maximum performance in every workout.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">460 EGP</span>
+        <span class="old-price">850 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'belt-1', name: 'Premium gym waist belt', price: 460})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="strap" data-price="70">
+        <img src="../../img/acc7.png" alt="Figure 8 lifting straps">
+    <h3>Figure 8 lifting straps</h3>
+    <p>Figure 8 straps engineered for heavy lifting,
+         giving you a locked-in grip with zero slip. 
+        Perfect for deadlifts and power training where maximum control and strength matter.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">70 EGP</span>
+        <span class="old-price">90 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'strap-4', name: 'Gym Lifting Strap', price: 70})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="belt" data-price="200">
+        <img src="../../img/acc8.jpeg" alt="Premium gym waist belt">
+    <h3>Premium gym waist belt</h3>
+    <p>Premium gym waist belt crafted to stabilize your core
+         and reduce back strain during heavy lifts. Designed for maximum support, comfort,
+         and confidence in every workout.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">200 EGP</span>
+        <span class="old-price">250 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'belt-2', name: 'Premium gym waist belt', price: 200})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="shaker" data-price="80">
+        <img src="../../img/acc9.png" alt="Shaker Bottle">
+    <h3 class="home">Shaker Bottle</h3>
+    <p>For smooth mixing and everyday use, it features a leak-proof lid, 
+        a built-in mixing ball, and a comfortable grip.
+         Whether you’re preparing protein shakes, pre-workout, or hydration drinks,
+          the shaker is made from high-quality BPA-free materials 
+          to ensure safe and long-lasting use. Its compact design fits easily in
+           gym bags and cup holders, making it a reliable choice for training, work, or 
+           travel</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">8O EGP</span>
+        <span class="old-price">130 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'shaker-1', name: 'Shaker Bottle', price: 80})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="bag" data-price="300">
+        <img src="../../img/acc10.jpeg" alt="Gym bag">
+    <h3>Gym bag</h3>
+    <p>Durable gym bag with spacious compartments to carry all your workout essentials.
+         Stylish, lightweight, and perfect for the gym, travel, or daily use.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">300 EGP</span>
+        <span class="old-price">450 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'bag-1', name: 'Gym Bag', price: 300})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="bag" data-price="360">
+        <img src="../../img/acc11.jpeg" alt="Gym bag">
+    <h3>Gym bag</h3>
+    <p>High-quality gym bag designed for easy organization and effortless carrying. 
+        Made for athletes on the go, 
+        keeping your gear safe and accessible.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">360 EGP</span>
+        <span class="old-price">459 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'bag-2', name: 'Gym Bag', price: 360})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="rope" data-price="20">
+        <img src="../../img/acc12.jpg" alt="Durable jump rope">
+    <h3>Durable jump rope</h3>
+    <p>Durable jump rope built for speed, smooth rotation,
+         and a comfortable grip. Perfect for cardio, HIIT, 
+        and full-body workouts anywhere.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">20 EGP</span>
+        <span class="old-price">25 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'rope-1', name: 'Durable jump rope', price: 20})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="rope" data-price="20">
+        <img src="../../img/acc13.jpg" alt="Durable jump rope">
+    <h3>Durable jump rope</h3>
+    <p>Premium jump rope designed for fast,
+         tangle-free rotations and a secure grip. Ideal for cardio, endurance,
+         and intense workout sessions.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">20 EGP</span>
+        <span class="old-price">25 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'rope-2', name: 'Durable jump rope', price: 20})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="grip" data-price="10">
+        <img src="../../img/acc14.jpg" alt="hand grip">
+    <h3>hand grip</h3>
+    <p>Sturdy hand grip trainer to strengthen your hands, wrists, 
+        and forearms. Compact and portable, 
+        perfect for improving grip strength anywhere.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">10 EGP</span>
+        <span class="old-price">25 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'grip-1', name: 'Hand Grip', price: 10})">Add To Cart</button>
+</div>
+<div class="product-card"data-category="grip" data-price="20">   
+     <img src="../../img/acc15.jpg" alt="hand grip">
+    <h3>hand grip</h3>
+    <p>Ergonomic hand grip designed to boost grip strength and forearm endurance. 
+        Durable and portable, 
+        perfect for home, gym, or office workouts.</p>
+
+    <!-- السعر -->
+    <div class="price">
+        <span class="current-price">20 EGP</span>
+        <span class="old-price">25 EGP</span> 
+    </div>
+
+    <button onclick="addToCartItem({id: 'grip-1', name: 'Hand Grip', price: 20})">Add To Cart</button>
+</div>
+
+
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="../../img/logo.png" alt="Logo">
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li onclick="location.href='/pages/home/home.html'">HOME</li>
+                <li onclick="location.href='/pages/accessories/accessories.html'">ACCESSORIES</li>
+                <li onclick="location.href='/pages/supplements/supplements.html'">SUPPLEMENTS</li>
+                <li onclick="location.href='/pages/compressions/compressions.html'">COMPRESSIONS</li>
+                <li onclick="location.href='/pages/blog/blog.html'">BLOG</li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+            <p class="copyright">
+                &copy; 2025 Only Bugs Store. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+    <script src="/cart.js"></script>
+    <script src="/filterProducts.js"></script>
+</body>
+</html>
